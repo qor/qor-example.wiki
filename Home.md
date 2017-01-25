@@ -1,1 +1,1 @@
-Welcome to the qor-example wiki!
+Don't forget to install project dependencies with `go get ./...`
